@@ -1,4 +1,4 @@
-# academic-writing
+# academic-writing v2.0.0 — Research & Thesis Edition
 
 A unified, lightweight, Markdown-only agent skill for academic writing, editing, and critical review—covering essays, research proposals, literature reviews, master's theses, quantitative finance empirical research, rewrites, and rubric reviews (English and Vietnamese).
 
@@ -12,19 +12,27 @@ No runtime dependencies, paid APIs, or external services are required.
 - **Natural academic voice**: Removes AI clichés and inflated phrasing without mechanical word bans or AI-detector gaming.
 - **Clean deliverables**: Keeps internal notes, logs, and placeholders strictly outside submission-ready manuscripts.
 
-## Installation
+## Research & Thesis Edition
 
-### Orca / Antigravity / Codex / Claude (standard `~/.agents/skills`)
+The single SKILL.md routes to optional references for research design, literature review, empirical analysis and thesis examination. The methodological foundation is Collis & Hussey (2014). See [sources.md](sources.md) and [CHANGELOG.md](CHANGELOG.md).
 
+## Installation and updates
+
+Use Git to clone the entire repository into a skill directory named academic-writing recognized by your host. Check your installed host's documentation/settings before choosing a path. Common candidate roots: Hermes ~/.hermes/skills; Claude Code ~/.claude/skills; Codex ~/.agents/skills; Antigravity workspace .agents/skills (version dependent); Orca uses the underlying agent's skill discovery. These are guidance, not tested compatibility claims.
+
+Example (Bash, for a host using ~/.agents/skills):
 ```bash
 git clone https://github.com/Tiger6222/academic-writing-skill.git ~/.agents/skills/academic-writing
+git -C ~/.agents/skills/academic-writing pull --ff-only
 ```
 
-### Workspace-local installation
-
-```bash
-git clone https://github.com/Tiger6222/academic-writing-skill.git .agents/skills/academic-writing
+PowerShell example (same candidate root):
+```powershell
+git clone https://github.com/Tiger6222/academic-writing-skill.git "$HOME/.agents/skills/academic-writing"
+git -C "$HOME/.agents/skills/academic-writing" pull --ff-only
 ```
+
+For existing installations only run the pull command from the actual checkout. Preserve local changes; never force reset. Restart/reload the host if needed and explicitly invoke academic-writing. Keep one upstream repository; use separate clones or supported links as appropriate. For rollback, inspect git log and check out a known prior commit in a clean checkout. No third-party runtime is required. Run [manual acceptance cases](tests/acceptance.md) on each host.
 
 ## Usage Example
 

@@ -1,0 +1,6 @@
+# Critical literature review
+Source foundation: Collis & Hussey (2014), chapter 5, especially pp. 87–94.
+Define scope, concepts, databases, search terms, dates and inclusion criteria proportional to the assignment. Track search limitations; do not label a narrative review systematic unless its protocol and screening actually support that label.
+For each source record bibliographic identity, research question, theory, context/sample, methods, results, limitations, relevance and precise evidence location. Distinguish full-text verification from abstract-only access. Follow important primary citations and seek contrary evidence.
+Write by research theme or debate: establish what is known, compare findings, examine differences in methods/context, assess limitations, then explain implications for the current question. Separate established consensus from contested and missing evidence. Avoid one paragraph per author unless justified.
+A gap must follow from reviewed evidence and matter theoretically or practically; a new country or period alone is not automatically a contribution. Qualify novelty claims to search scope. Never invent sources or infer results from titles. Apply institutional citation rules; APA 7 is a default outside the textbook, which discusses Harvard.

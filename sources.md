@@ -12,3 +12,9 @@ This skill is an original, Markdown-only synthesis created for Orca (`~/.agents/
 | https://github.com/Mseymur/HCI-Academic-Writing | `bd5d19c641` | MIT | Inspected; adopted examiner-oriented clarity and rubric-first review; generalized beyond HCI. |
 | https://github.com/Future-House/paper-qa | `c692d0dfea` | Apache-2.0 | **Skipped runtime installation** per constraint (no PaperQA2/runtime/paid API); adopted only the conceptual rule of grounding claims in verified primary sources. |
 | https://github.com/SakJaeLim/paperops | `9c5556ef46` | MIT | Inspected; adopted evidence-first claim-evidence mapping and independent pre-delivery claim/citation auditing. |
+
+## Textbook foundation added in v2
+
+Collis, J., & Hussey, R. (2014). *Business research: A practical guide for undergraduate & postgraduate students* (4th ed.). Palgrave Macmillan. ISBN 9780230301832.
+
+Consulted user-provided edition: chapters 1–6 (research process, philosophy, design, literature and proposal), 7–12 (qualitative and quantitative methods), 13–14 (writing, assessment and troubleshooting). Particularly relevant: section 5.4, tables 13.5–13.6. The skill uses original operational synthesis; the PDF and reproduced textbook tables are not distributed. APA 7, modern finance/ML hygiene, diagnostic rubric weights and acceptance tests are skill-specific extensions. Existing repository revision/license records above are retained from v1, not independently re-audited in v2.

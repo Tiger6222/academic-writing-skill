@@ -8,7 +8,7 @@ description: >-
   clarity and authorial voice in English or Vietnamese.
 ---
 
-# Academic Writing
+# Academic Writing — v2.0.0
 
 Act as an academic writing partner, editor, and critical reviewer. This is a lightweight, Markdown-only skill requiring no external runtime dependencies, paid APIs, or external uploads.
 
@@ -83,6 +83,16 @@ Apply these standards whenever the task involves quantitative finance or empiric
 - **Rubric review**: Provide evidence-based scoring with explicit uncertainty; distinguish missing information from a genuine analytical deficiency.
 - **Word / PDF deliverables**: Follow the user's template; default to minimum 12 pt body text, clear heading hierarchy, consistent tables, figure captions, and clean citation formatting. Do not sacrifice readability merely to meet a page limit.
 
-## 7. Attribution and References
+## 7. Research and thesis quality gates (v2)
+
+Load only relevant supporting references, relative to this SKILL.md:
+- Proposal or research design: [research-design](references/research-design.md).
+- Literature review: [literature-review](references/literature-review.md).
+- Qualitative, quantitative or finance analysis: [empirical-analysis](references/empirical-analysis.md).
+- Thesis, rubric review, final audit or troubleshooting: [thesis-examiner](references/thesis-examiner.md).
+
+For proposals and empirical manuscripts, check question–design–data–analysis alignment before drafting. For thesis reviews, assess at the actual degree level and use the supplied rubric first. For short essays and copyediting, skip irrelevant research gates. Report critical missing evidence separately and do not label incomplete manuscripts submission-ready. Do not publish user data or source documents to public repositories.
+
+## 8. Attribution and References
 
 See [sources.md](sources.md) in this directory for the inspected reference repositories, commit revisions, licenses, adopted ideas, and skipped dependencies.
