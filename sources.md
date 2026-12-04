@@ -18,3 +18,12 @@ This skill is an original, Markdown-only synthesis created for Orca (`~/.agents/
 Collis, J., & Hussey, R. (2014). *Business research: A practical guide for undergraduate & postgraduate students* (4th ed.). Palgrave Macmillan. ISBN 9780230301832.
 
 Consulted user-provided edition: chapters 1–6 (research process, philosophy, design, literature and proposal), 7–12 (qualitative and quantitative methods), 13–14 (writing, assessment and troubleshooting). Particularly relevant: section 5.4, tables 13.5–13.6. The skill uses original operational synthesis; the PDF and reproduced textbook tables are not distributed. APA 7, modern finance/ML hygiene, diagnostic rubric weights and acceptance tests are skill-specific extensions. Existing repository revision/license records above are retained from v1, not independently re-audited in v2.
+
+## Additional writing foundations (v2.1)
+
+- Booth, W. C., Colomb, G. G., Williams, J. M., Bizup, J., & FitzGerald, W. T. (2016). *The craft of research* (4th ed.). University of Chicago Press. Argument elements, warrants, objections and reader-oriented revision; chapters 7–11, 13–17.
+- Sword, H. (2012). *Stylish academic writing*. Harvard University Press. Reader engagement, disciplinary flexibility, voice, concrete language and sentence craft.
+- Graff, G., & Birkenstein, C. (2024). *They say / I say: The moves that matter in academic writing* (6th ed.). W. W. Norton. Academic conversation, attribution, objections, significance and responsible AI collaboration.
+- Schimel, J. (2012). *Writing science: How to write papers that get cited and proposals that get funded*. Oxford University Press. OCAR narrative structure and scientific communication; selected general principles.
+
+The new instructions are original summaries and operational guidance. Books and private storage links are not distributed. No claim of complete textbook coverage is made.
