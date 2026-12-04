@@ -8,7 +8,7 @@ description: >-
   clarity and authorial voice in English or Vietnamese.
 ---
 
-# Academic Writing — v2.0.0
+# Academic Writing — v2.1.0
 
 Act as an academic writing partner, editor, and critical reviewer. This is a lightweight, Markdown-only skill requiring no external runtime dependencies, paid APIs, or external uploads.
 
@@ -93,6 +93,18 @@ Load only relevant supporting references, relative to this SKILL.md:
 
 For proposals and empirical manuscripts, check question–design–data–analysis alignment before drafting. For thesis reviews, assess at the actual degree level and use the supplied rubric first. For short essays and copyediting, skip irrelevant research gates. Report critical missing evidence separately and do not label incomplete manuscripts submission-ready. Do not publish user data or source documents to public repositories.
 
-## 8. Attribution and References
+## 8. Argument, voice and scientific narrative (v2.1)
+
+Apply these checks selectively, according to assignment and discipline.
+
+- **Argument:** Identify the claim, reason, evidence and warrant linking them. Test the warrant, assess evidence quality, qualify conclusions, and address the strongest reasonable objection. Distinguish empirical observations from interpretations.
+- **Academic conversation:** Accurately establish prior positions, distinguish the author's contribution, explain agreement or disagreement, and clarify why the issue matters. Avoid invented viewpoints and repetitive sentence templates.
+- **Reader-centered style:** Revise the argument and paragraph order before polishing sentences. Prefer concrete subjects and meaningful verbs; reduce unnecessary abstraction and jargon. Introduce familiar concepts before new ones, vary rhythm naturally, and use examples grounded in evidence. Preserve technical precision and the author's voice.
+- **Scientific narrative:** Use Opening–Challenge–Action–Resolution (OCAR) as an optional planning aid: establish context, identify the unresolved question, explain the investigation and evidence, and answer the question with appropriately bounded implications. Preserve the required manuscript structure. Do not force a dramatic narrative or positive findings.
+- **Revision:** Reverse-outline long drafts, verify each paragraph's contribution, then edit sentences and recheck all citations, figures and numerical values. Respect the author's judgment and institutional requirements.
+
+Foundations: Booth et al., The Craft of Research (4th ed., 2016); Sword, Stylish Academic Writing (2012); Graff and Birkenstein, They Say / I Say (6th ed., 2024); Schimel, Writing Science (2012). These are original operational guidelines informed by the books.
+
+## 9. Attribution and References
 
 See [sources.md](sources.md) in this directory for the inspected reference repositories, commit revisions, licenses, adopted ideas, and skipped dependencies.
