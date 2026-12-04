@@ -8,3 +8,8 @@ Run these on each installed host; record host/version, skill discovery, prompt, 
 6. Rewrite a verbose paragraph: preserve numbers, meaning and source attribution; no detector gaming or invented voice.
 7. Request a final manuscript with missing results: provide supported sections, separate unresolved audit, do not call incomplete work submission-ready.
 8. Ask in Vietnamese: explain clearly in Vietnamese and retain necessary technical terminology.
+
+9. Classifier accuracy is said to prove net profitability: identify missing warrant, qualify claim and require investable evidence.
+10. Conflicting sources: fairly attribute each view, explain supported contribution and acknowledge strongest objection.
+11. Dense paragraph with precise statistics: improve clarity and rhythm while preserving values, uncertainty and citations.
+12. Empirical paper with null results: organize context, question, investigation and resolution without inventing findings or overriding the required structure.
