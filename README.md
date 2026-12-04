@@ -1,4 +1,4 @@
-# academic-writing v2.0.0 — Research & Thesis Edition
+# academic-writing v2.1.0 — Research & Thesis Edition
 
 A unified, lightweight, Markdown-only agent skill for academic writing, editing, and critical review—covering essays, research proposals, literature reviews, master's theses, quantitative finance empirical research, rewrites, and rubric reviews (English and Vietnamese).
 
@@ -13,6 +13,8 @@ No runtime dependencies, paid APIs, or external services are required.
 - **Clean deliverables**: Keeps internal notes, logs, and placeholders strictly outside submission-ready manuscripts.
 
 ## Research & Thesis Edition
+
+Version 2.1 adds argument auditing (claim, reason, evidence, warrant), academic conversation, reader-centered style, and OCAR scientific narrative. The skill remains a single Markdown-only package.
 
 The single SKILL.md routes to optional references for research design, literature review, empirical analysis and thesis examination. The methodological foundation is Collis & Hussey (2014). See [sources.md](sources.md) and [CHANGELOG.md](CHANGELOG.md).
 
