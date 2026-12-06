@@ -1,49 +1,62 @@
-# academic-writing v2.1.0 — Research & Thesis Edition
+# academic-writing v3.0.0 — Full Operational Edition
 
-A unified, lightweight, Markdown-only agent skill for academic writing, editing, and critical review—covering essays, research proposals, literature reviews, master's theses, quantitative finance empirical research, rewrites, and rubric reviews (English and Vietnamese).
+A unified, lightweight, Markdown-only agent skill for academic writing, editing, and critical review—covering essays, research proposals, literature reviews, master's theses, quantitative finance empirical research, rewrites, rubric reviews, and bilingual English/Vietnamese manuscripts.
 
-No runtime dependencies, paid APIs, or external services are required.
+**Zero runtime dependencies. Zero paid APIs. Zero external uploads.**
 
 ## Highlights
 
-- **Single unified workflow**: Routes automatically across essays, research proposals, literature reviews, theses, empirical finance papers, rewrites, and rubric reviews.
-- **Citation & evidence integrity**: Enforces strict 1-to-1 APA 7 matching, zero fabricated citations/DOIs/numbers, and explicit flagging of unverified items outside submission-ready prose.
-- **Quantitative finance rigor**: Separates statistical vs. economic significance, association vs. causality, in-sample vs. out-of-sample results, and audits point-in-time availability, look-ahead/survivorship bias, transaction costs, and liquidity limits.
-- **Natural academic voice**: Removes AI clichés and inflated phrasing without mechanical word bans or AI-detector gaming.
-- **Clean deliverables**: Keeps internal notes, logs, and placeholders strictly outside submission-ready manuscripts.
+- **True Progressive Disclosure**: A compact `SKILL.md` core router (~1,500 words) conditionally loads only 1–3 task-relevant modules from `references/` per session.
+- **Full Five-Book Operationalization**: Converts five foundational texts (Collis & Hussey 2014; Booth et al. 2016; Sword 2012; Graff & Birkenstein 2024; Schimel 2012) into scannable tables, checklists, and workflows—not high-level slogans.
+- **Standardized Planning & Audit Templates**: Includes 5 Markdown working matrices (`Claim–Evidence–Warrant Map`, `Literature Synthesis Matrix`, `Research Alignment Record`, `Rubric Audit Report`, `Revision Change Log`) kept strictly outside submission-ready prose.
+- **Quantitative Finance & Empirical Rigor**: Covers qualitative trustworthiness, quantitative scale-to-test mapping, PEAD/SUE/CAR event studies, bias hygiene (`point-in-time`, `look-ahead`, `survivorship`, `data leakage`), and econometric table standards.
+- **Vietnamese Academic Style**: Dedicated bilingual guide preventing *translationese* and enforcing a 3-tier terminology policy.
+- **Transparent AI Collaboration & Integrity**: Zero fabricated citations/DOIs/numbers (`UNVERIFIED` flagged outside prose), anti-detector-gaming stance, and *Reveal, Don't Conceal* bot-draft auditing.
 
-## Research & Thesis Edition
+## Repository Structure (16 Files)
 
-Version 2.1 adds argument auditing (claim, reason, evidence, warrant), academic conversation, reader-centered style, and OCAR scientific narrative. The skill remains a single Markdown-only package.
+```text
+academic-writing/
+├── SKILL.md                                   # Core router, workflow & guardrails
+├── README.md
+├── CHANGELOG.md
+├── LICENSE                                    # MIT
+├── sources.md                                 # 5 textbooks + v1 historical attribution
+├── references/
+│   ├── research-design.md                     # 4-axis classification, paradigms, 7-point proposal gate
+│   ├── literature-review.md                   # Search checklist, access tags, thematic synthesis
+│   ├── empirical-analysis.md                  # Qualitative, quantitative, quant finance & ML hygiene
+│   ├── thesis-examiner.md                     # Degree levels, rubrics, visuals, troubleshooting, chunking
+│   ├── argument-and-conversation.md           # Condition+Cost, 5-part argument, They Say/I Say, AI Ch. 19
+│   ├── scientific-narrative-and-style.md      # OCAR/ABDCE/LDR/LD, Topic/Stress, 4-pass editing, limitations
+│   ├── templates.md                           # 5 standardized planning & audit matrices
+│   └── vietnamese-academic-style.md           # Anti-translationese & 3-tier bilingual terminology
+└── tests/
+    ├── acceptance.md                          # 18 behavioral test cases (TC-01 to TC-18)
+    ├── structural-checks.md                   # 8 zero-API static checks (SC-01 to SC-08)
+    └── host-compatibility.md                  # Cross-host verification log (5 hosts)
+```
 
-The single SKILL.md routes to optional references for research design, literature review, empirical analysis and thesis examination. The methodological foundation is Collis & Hussey (2014). See [sources.md](sources.md) and [CHANGELOG.md](CHANGELOG.md).
+## Installation and Safe Updates
 
-## Installation and updates
+Clone into the skill directory recognized by your host (common roots: `~/.agents/skills`, `~/.claude/skills`, `~/.hermes/skills`; Orca uses the underlying agent's discovery):
 
-Use Git to clone the entire repository into a skill directory named academic-writing recognized by your host. Check your installed host's documentation/settings before choosing a path. Common candidate roots: Hermes ~/.hermes/skills; Claude Code ~/.claude/skills; Codex ~/.agents/skills; Antigravity workspace .agents/skills (version dependent); Orca uses the underlying agent's skill discovery. These are guidance, not tested compatibility claims.
-
-Example (Bash, for a host using ~/.agents/skills):
 ```bash
 git clone https://github.com/Tiger6222/academic-writing-skill.git ~/.agents/skills/academic-writing
 git -C ~/.agents/skills/academic-writing pull --ff-only
 ```
 
-PowerShell example (same candidate root):
-```powershell
-git clone https://github.com/Tiger6222/academic-writing-skill.git "$HOME/.agents/skills/academic-writing"
-git -C "$HOME/.agents/skills/academic-writing" pull --ff-only
-```
+Preserve local edits and never force-reset. For rollback, inspect `git log` and check out a prior tag (e.g., `v2.1.0` or commit `8e9a932e39`).
 
-For existing installations only run the pull command from the actual checkout. Preserve local changes; never force reset. Restart/reload the host if needed and explicitly invoke academic-writing. Keep one upstream repository; use separate clones or supported links as appropriate. For rollback, inspect git log and check out a known prior commit in a clean checkout. No third-party runtime is required. Run [manual acceptance cases](tests/acceptance.md) on each host.
+## Verification
+
+1. Run all 8 zero-API static checks in [tests/structural-checks.md](tests/structural-checks.md).
+2. Run the 18 behavioral cases in [tests/acceptance.md](tests/acceptance.md) on your host and record results in [tests/host-compatibility.md](tests/host-compatibility.md).
 
 ## Usage Example
 
-> Use `academic-writing` to review my research proposal against the attached rubric, improve clarity, and verify citations without changing my findings.
+> Use `academic-writing` to review my quantitative finance thesis proposal against the attached rubric, audit citations and identification limits, and improve clarity without changing my numbers.
 
-## Attribution
+## Attribution & License
 
-See [sources.md](sources.md) for the inspected reference repositories, commit revisions, licenses, and adopted design principles.
-
-## License
-
-MIT License — see [LICENSE](LICENSE).
+See [sources.md](sources.md) for full textbook and historical repository attribution. Licensed under the MIT License — see [LICENSE](LICENSE).
